@@ -1,5 +1,4 @@
 venv/
-.env*
 train.csv
 val.csv
 fine_tuned_model/
@@ -8,3 +7,6 @@ onnx_model/
 test_dataset/
 results/
 dataset/
+wandb/
+config.bat
+node_modules
