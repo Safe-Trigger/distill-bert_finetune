@@ -1,0 +1,10 @@
+venv/
+.env*
+train.csv
+val.csv
+fine_tuned_model/
+fine_tuned_model_optimized/
+onnx_model/
+test_dataset/
+results/
+dataset/
